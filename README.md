@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛃 ML-CUSTOMS-MODEL
+# 🛃 A Model trained to detect Knives, For use by customs officers
 
 ### AI-powered X-ray baggage triage for customs & airport security
 
@@ -14,8 +14,6 @@ Upload an X-ray scan of a bag and get back the knives and scissors in it, with b
 ![Model](https://img.shields.io/badge/model-YOLOv8s-blue)
 ![Python](https://img.shields.io/badge/python-3.x-blue)
 ![UI](https://img.shields.io/badge/UI-Streamlit-ff4b4b)
-
-<img src="runs/detect/customs_xray_v1-4/val_batch0_pred.jpg" width="85%" alt="Model predictions on held-out OPIXray scans">
 
 <sub>Real predictions on validation scans the model never trained on.</sub>
 
@@ -57,18 +55,6 @@ Trained for **30 epochs** on OPIXray (YOLOv8s, 640 px, batch 16, about **5.2 h**
 | 📦 Utility Knife | **93%** | — |
 | 🔪 Straight Knife | **79%** | 12% labelled as Utility Knife, 6% missed |
 
-<details>
-<summary><b>📈 Training curves, PR curve & confusion matrix</b></summary>
-
-<br>
-
-<img src="runs/detect/customs_xray_v1-4/results.png" width="100%">
-
-<img src="runs/detect/customs_xray_v1-4/BoxPR_curve.png" width="49%"> <img src="runs/detect/customs_xray_v1-4/confusion_matrix_normalized.png" width="49%">
-
-<img src="runs/detect/customs_xray_v1-4/BoxF1_curve.png" width="49%"> <img src="runs/detect/customs_xray_v1-4/labels.jpg" width="49%">
-
-</details>
 
 **Reading the numbers honestly:**
 - High mAP@50 with lower mAP@50-95 means the model finds the items reliably but its boxes are not always tight. That is usually fine for triage, because an officer only needs to know where to look.
@@ -104,14 +90,14 @@ Trained for **30 epochs** on OPIXray (YOLOv8s, 640 px, batch 16, about **5.2 h**
 
 ## 🚀 Quick start
 
-### 1. Clone (with Git LFS)
+### 1. Clone 
 
-The weights and dataset are stored in **Git LFS** and marked `export-ignore`, so GitHub's *Download ZIP* button **won't include them**. Clone the repo instead:
+The Weights and models are on the repository, however the training dataset was removed to keep the repository light. You may find the training datasets [**here**](https://github.com/OPIXray-author/OPIXray)
 
 ```bash
 git lfs install
-git clone https://github.com/AdamAlNajar/ML-CUSTOMS-MODEL.git
-cd ML-CUSTOMS-MODEL
+git clone https://github.com/AdamAlNajar/Knives-Detector-Model.git
+cd Knives-Detector-Model
 ```
 
 ### 2. Install
@@ -136,15 +122,9 @@ Open `http://localhost:8501`, upload a `.jpg` / `.png` X-ray scan and you get a 
 
 ## 🔁 Retrain from scratch
 
-**1. Rebuild the dataset from its parts**
+**1. Download the dataset [**here**](https://github.com/OPIXray-author/OPIXray)**
 
-```bash
-# Linux / macOS
-cat data.zip.part-* > data.zip && unzip data.zip
 
-# Windows (cmd)
-copy /b data.zip.part-00+data.zip.part-01+data.zip.part-02 data.zip
-```
 
 **2. (Optional) Convert the raw OPIXray annotations.** Skip this if `data/yolo/` already exists.
 
