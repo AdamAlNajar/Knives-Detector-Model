@@ -1,0 +1,1059 @@
+{
+	"tldrawFileFormatVersion": 1,
+	"schema": {
+		"schemaVersion": 2,
+		"sequences": {
+			"com.tldraw.store": 5,
+			"com.tldraw.asset": 1,
+			"com.tldraw.camera": 1,
+			"com.tldraw.document": 2,
+			"com.tldraw.instance": 26,
+			"com.tldraw.instance_page_state": 5,
+			"com.tldraw.page": 1,
+			"com.tldraw.instance_presence": 6,
+			"com.tldraw.pointer": 1,
+			"com.tldraw.shape": 4,
+			"com.tldraw.user": 1,
+			"com.tldraw.asset.image": 6,
+			"com.tldraw.asset.video": 5,
+			"com.tldraw.asset.bookmark": 2,
+			"com.tldraw.shape.group": 0,
+			"com.tldraw.shape.text": 4,
+			"com.tldraw.shape.bookmark": 4,
+			"com.tldraw.shape.draw": 5,
+			"com.tldraw.shape.geo": 14,
+			"com.tldraw.shape.note": 15,
+			"com.tldraw.shape.line": 5,
+			"com.tldraw.shape.frame": 1,
+			"com.tldraw.shape.arrow": 8,
+			"com.tldraw.shape.highlight": 4,
+			"com.tldraw.shape.embed": 4,
+			"com.tldraw.shape.image": 7,
+			"com.tldraw.shape.video": 6,
+			"com.tldraw.binding.arrow": 1
+		}
+	},
+	"records": [
+		{
+			"x": 0,
+			"y": 0,
+			"lastActivityTimestamp": 0,
+			"meta": {},
+			"id": "pointer:pointer",
+			"typeName": "pointer"
+		},
+		{
+			"x": 2299.2034511139236,
+			"y": 1830.3651123044024,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:EtcrFKwh0n4e9iXGCzm_d",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 462.2794780482509,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Types of data used in ML"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aYdTE",
+			"typeName": "shape"
+		},
+		{
+			"x": 645.2114481744303,
+			"y": 1598.2055448736326,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:CG6MOq9O3teaAqTcUyOrP",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 148.17306757073925,
+				"font": "draw",
+				"textAlign": "middle",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "AI"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aEaFI",
+			"typeName": "shape"
+		},
+		{
+			"x": 506.20317420346726,
+			"y": 2081.360436531311,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:i9JvhSwEuT55vf_mRmk42",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 507.45724047331885,
+				"font": "draw",
+				"textAlign": "middle",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Machine Learning"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aFU7u",
+			"typeName": "shape"
+		},
+		{
+			"x": -2032.5991606837658,
+			"y": -1518.526044125732,
+			"z": 1.4890677667596446,
+			"meta": {},
+			"id": "camera:page:page",
+			"typeName": "camera"
+		},
+		{
+			"name": "",
+			"color": "#F2555A",
+			"imageUrl": "",
+			"meta": {},
+			"id": "user:vgN88gB7gk92uaD50bAJI",
+			"typeName": "user"
+		},
+		{
+			"editingShapeId": null,
+			"croppingShapeId": null,
+			"selectedShapeIds": [
+				"shape:rx4ua6I8acppcf4IHqUKL"
+			],
+			"hoveredShapeId": null,
+			"erasingShapeIds": [],
+			"hintingShapeIds": [],
+			"focusedGroupId": null,
+			"meta": {},
+			"id": "instance_page_state:page:page",
+			"pageId": "page:page",
+			"typeName": "instance_page_state"
+		},
+		{
+			"x": 887.1565361427852,
+			"y": 2234.178197288226,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:mn4Nj59usr7uoUcjY6gPv",
+			"type": "highlight",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAACaOx8hQ0AAALg8AADDQAAAw0DDPMNAAADDQAAAwzwAAMNAAAAkQ8M8H0MAACRDAADuRAAAcUMAAHtDAABxQwAAw0AAAMNAAADDPAAAwzwAAMNAAADDPAAAwzwAAL1AAADDPAAAw0AAAMM8AADDQAAAw0AAAMNAAADDPAAAw0AAAL1AAADDQAAAwzwAAMM8AADDQAAAwzwAAMM8AADDPAAAwzwAAMM8AAC9QAAAwzwAAMNAAADDQAAAw0AAACRDAADDPAAAw0AAAMM8AAC4PAAAwzwAAMM8AADDPAAAwzwAAMM8AADDPAAAw0AAAMM8AADDQAAAwzwAAMNAAAC4PAAAwzwAAMM8AAC4PAAAZjwAAJo8AADDPAAAwzwAALg8AADDPAAAwzwAAMM8AACPPAAAZjoAAOw5AAA=",
+						"dim": 2
+					}
+				],
+				"color": "black",
+				"size": "m",
+				"isComplete": true,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:page",
+			"index": "aQyln",
+			"typeName": "shape"
+		},
+		{
+			"x": 1519.630064009182,
+			"y": 1847.8568889575413,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:nCdjpaO81rMC7NzfkF00O",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 612.0609880213121,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Components of machine learning"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aRHnr",
+			"typeName": "shape"
+		},
+		{
+			"x": 1524.8908292612355,
+			"y": 1961.9013077743393,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:ZoAimoeMS6v2XF-mzwXjJ",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 159.00150461584644,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Testing + Evaluation"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aUB02",
+			"typeName": "shape"
+		},
+		{
+			"x": 2185.6390181282013,
+			"y": 1864.6653718565713,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:I50nWtaclAxDzzS5G347b",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 291.79032933733697,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Dataset"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aZElX",
+			"typeName": "shape"
+		},
+		{
+			"x": 172.9781468510713,
+			"y": 1732.2580344911294,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Vas8Achsc5H772mcpL32q",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 306.9752975544045,
+				"font": "draw",
+				"textAlign": "middle",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Branch of AI"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aIHoQ",
+			"typeName": "shape"
+		},
+		{
+			"x": 634.9208209800893,
+			"y": 2073.4194738176957,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:ZaztO1dgrHL1ML0uPykZD",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": -310.83782912207295,
+					"y": -295.34015250737457
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:page",
+			"index": "aHoAU",
+			"typeName": "shape"
+		},
+		{
+			"x": 1761.3520320595328,
+			"y": 1970.9547177429888,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:y9hW7map740DtYvIhodf-",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 156.43244048605925,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Data"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aVcUY",
+			"typeName": "shape"
+		},
+		{
+			"x": 486.1354746260879,
+			"y": 2228.305970437472,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:F4gIXdL8yo4ltd6EKgsTY",
+			"type": "highlight",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAACFOR8hMzwAAMNAAADDPAAAJEMAAMNAAAAfQwAAw0AAAOZEAAADRwAAn0UAAHNIAADySAAA7kUAALZHAAAuRgAAT0VIvYVDAAAfQwAAw0AAAMM8AADDPAAAHzwAAMM7AAAfOwAACjsAALg8AADDQAAAwzy4PCRDAAC4PAAAw0AAAMNAAADDQMM8wzwAAMM8AADDPAAAwzwAAMM8AADDPAAArjsAAA==",
+						"dim": 2
+					}
+				],
+				"color": "black",
+				"size": "m",
+				"isComplete": true,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:page",
+			"index": "aOMkQ",
+			"typeName": "shape"
+		},
+		{
+			"x": 711.9995298168275,
+			"y": 2119.802591061686,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:j48rIqQqDpIE1OAiggd-k",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 74.04112425203914,
+					"y": 85.84174068141238
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:page",
+			"index": "aJb9z",
+			"typeName": "shape"
+		},
+		{
+			"x": 2189.385069936265,
+			"y": 1929.1640944090036,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:rx4ua6I8acppcf4IHqUKL",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 167.96652924148202,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Testing Set"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "abCz3",
+			"typeName": "shape"
+		},
+		{
+			"x": 255.68773672671057,
+			"y": 1755.7775389153876,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:zvPDDqACyi9gIY8rUkxuC",
+			"type": "highlight",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAAD2PR8hZjwAAMNAAADDQAAAw0AAACRDAAC9QAAAwzwAAMNAAAAkQwAAJEMAAP1EAABPRQAAAEcAADFEAAB2QwAAoUYAAJ9FAABKRQAAe0MAAMM8AABDQwAAdkMAAB9DAADDQAAAw0AAACRDAADDPAAAw0AAAMNAAADDPAAAuDwAAMM8AACuPAAAuDy4vK48AABxPAAArjwAAMNAAADDQAAAwzwAAMM8AAAkQwAAvUAAAMNAAADDQAAATUPhPOFAAAAkQwAAuDwAAMNAAADDQMM8wzwAAMM8AADDPAAAw0AAAMM8AADDPAAAwzwAAMM8AAA=",
+						"dim": 2
+					}
+				],
+				"color": "black",
+				"size": "m",
+				"isComplete": true,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:page",
+			"index": "aNSSn",
+			"typeName": "shape"
+		},
+		{
+			"x": 734.3671400449963,
+			"y": 2230.8332579428597,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:l1CrmfGC1gL1FyMfdo-wq",
+			"type": "highlight",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAABSPAAAXDwAAMNAAADDQAAAJEMAAMNAAADDQAAAw0AAAL1AAADDQAAAwzwAAMNAAADDQAAAw0AAAMM8AADDQAAAuDwAAMNAAADDPAAAwzwAAMM8AADDPAAAw0AAAMM8AADDPAAAw0AAAMNAuLy9QAAAJEMAAMM8AADDQMO8w0AAAMM8AADDPAAAw0AAAL1AAADDQAAAw0AAAMNAw7zDPAAAwzwAAI88AADDOQAA",
+						"dim": 2
+					}
+				],
+				"color": "black",
+				"size": "m",
+				"isComplete": true,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:page",
+			"index": "aPGTI",
+			"typeName": "shape"
+		},
+		{
+			"x": 2185.8672439736506,
+			"y": 1896.9921200573935,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:OSHNQmFZkFK8fYy-dx5yN",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 212.54117629248495,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 0.9795383724769635,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Validation Set"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aa1VM",
+			"typeName": "shape"
+		},
+		{
+			"x": 651.9701341708055,
+			"y": 2099.5072226445045,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:2NhfKh7gdE-yDmjZigVrw",
+			"type": "highlight",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAACkOB8hUjwAAMM8AADDQAAAw0AAALg8AADDQAAAw0AAACRDAADDQAAAJEMAAHFDAABDRQAACEcAABpBAABaRgAA9kMAAMNAAABDQwAAdkMAAMNAAADDQAAAwzwAAMNAAADDQAAAw0AAACRDAAC9QAAA2kQAAHZDAAAkQwAAJEMAAPtEAADXPAAA10QAAHZDAAAkQwAAwzwAAMNAAADDQAAAw0AAAMNAAAC9QAAAw0AAAMNAAADDQAAATUMAANc8AADDQAAAw0AAACRDAAC9QAAAw0AAAMNAAADDQAAAw0AAAMM8AADDQAAAwzwAAL1Aw7zDQAAAw0AAAMNAAADDQMO8wzwAAMNAAADDPMO8wzwAALg8AADDPAAAwzwAAMM8AADDPAAAwzwAALg8AACuPAAAwzwAALg8AACuPAAAwzwAAMNAAAC9QAAAwzwAAMM8AADDQAAAwzwAAMNAAADDPAAAw0AAAMNAAADDPAAAvUAAALg8AACuPAAAwzwAAA==",
+						"dim": 2
+					}
+				],
+				"color": "black",
+				"size": "m",
+				"isComplete": true,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:page",
+			"index": "aMFIU",
+			"typeName": "shape"
+		},
+		{
+			"x": 715.7765264385914,
+			"y": 2072.4802206895324,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Ho3E96srKySiVljyi2jYH",
+			"type": "arrow",
+			"props": {
+				"kind": "arc",
+				"elbowMidPoint": 0.5,
+				"dash": "draw",
+				"size": "m",
+				"fill": "none",
+				"color": "black",
+				"labelColor": "black",
+				"bend": 0,
+				"start": {
+					"x": 0,
+					"y": 0
+				},
+				"end": {
+					"x": 1.7136373561705796,
+					"y": -443.64222621166164
+				},
+				"arrowheadStart": "none",
+				"arrowheadEnd": "arrow",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				},
+				"labelPosition": 0.5,
+				"font": "draw",
+				"scale": 1
+			},
+			"parentId": "page:page",
+			"index": "aGI9A",
+			"typeName": "shape"
+		},
+		{
+			"x": 1517.3871020800123,
+			"y": 1863.1758441535935,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:oT6hskjlYehw5VP1KMFKH",
+			"type": "highlight",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAACPPwAAjz8AAEhCAABDQgAAc0cAAFZMAAA6TgAAMU0AACdQKcAtUCzE1E8uwEROLsS8Sq6/SEfXvZdGSL2fQAAALkAAAENCAAAuQAAAPUQAAENAAABAR9dAD0EKPX1HAD1mSmY+l0cAAPZE9jwmRgAA7kQAAMVGAAAPRwAA4UQAAJRCAABaRAAAPUAAAC5AAAAzPAAAKTwAACk8AABIQgAAKTwAAENCAAAuQDM8M0YAAHNFcT2fQgAAz0UAAIpGPT37RAAAQ0AAAGxCSDy4QgAALkAAAC5AKTwpQAAAMzwAACk8MzwuQAAAKTwpPC5AAAApPAAAMzwpPCk8AAAzPAAAKTwzPCk8AAAuQAAAMzwAAClAKTxIQgAAj0IAAD1ASDxDQgAAQ0IAAEhCAAApPCk8LkAAACk8AAAzPAAAKTwAAKS/AAA=",
+						"dim": 2
+					}
+				],
+				"color": "black",
+				"size": "m",
+				"isComplete": true,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:page",
+			"index": "aWDOr",
+			"typeName": "shape"
+		},
+		{
+			"meta": {},
+			"id": "page:page",
+			"name": "Page 1",
+			"index": "a1",
+			"typeName": "page"
+		},
+		{
+			"gridSize": 10,
+			"name": "",
+			"meta": {},
+			"id": "document:document",
+			"typeName": "document"
+		},
+		{
+			"x": 1522.1992749462315,
+			"y": 1901.3331794615524,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Z-Lmzfh2g8PxJPJcNTJFw",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 171.3379557769008,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Algorithim"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aSa6E",
+			"typeName": "shape"
+		},
+		{
+			"followingUserId": null,
+			"opacityForNextShape": 1,
+			"stylesForNextShape": {
+				"tldraw:geo": "rectangle"
+			},
+			"brush": null,
+			"scribbles": [],
+			"cursor": {
+				"type": "default",
+				"rotation": 0
+			},
+			"isFocusMode": false,
+			"exportBackground": true,
+			"isDebugMode": false,
+			"isToolLocked": false,
+			"screenBounds": {
+				"x": 0,
+				"y": 0,
+				"w": 1510,
+				"h": 936
+			},
+			"insets": [
+				false,
+				false,
+				true,
+				false
+			],
+			"zoomBrush": null,
+			"isGridMode": false,
+			"isPenMode": false,
+			"chatMessage": "",
+			"isChatting": false,
+			"highlightedUserIds": [],
+			"isFocused": true,
+			"devicePixelRatio": 1,
+			"isCoarsePointer": false,
+			"isHoveringCanvas": false,
+			"openMenus": [],
+			"isChangingStyle": false,
+			"isReadonly": false,
+			"meta": {},
+			"duplicateProps": null,
+			"cameraState": "idle",
+			"id": "instance:instance",
+			"currentPageId": "page:page",
+			"typeName": "instance"
+		},
+		{
+			"x": 691.0130095297759,
+			"y": 1608.9532846501686,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:y48F9TLuRbM8YbXQ19IwV",
+			"type": "highlight",
+			"props": {
+				"segments": [
+					{
+						"type": "free",
+						"path": "AAAAAAAAAAD2OB8hTUAAAMNAAAAkQwAAvUAAAEhDAADXQAAAJEMAAPtEAABFRQAAe0MAAHFDAAB2QwAAw0AAAMM8AACuPAAArjwAAD08AACFOQAAHzwAAMM8wzyuPAAA1zsAAA==",
+						"dim": 2
+					}
+				],
+				"color": "black",
+				"size": "m",
+				"isComplete": true,
+				"isPen": false,
+				"scale": 1,
+				"scaleX": 1,
+				"scaleY": 1
+			},
+			"parentId": "page:page",
+			"index": "aL2mA",
+			"typeName": "shape"
+		},
+		{
+			"x": 1496.441915774163,
+			"y": 1891.983631549333,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:lPfSYdJQ-LADvp0dXhR07",
+			"type": "geo",
+			"props": {
+				"w": 404.56100410809154,
+				"h": 167.66344326175613,
+				"geo": "rectangle",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"flipX": false,
+				"flipY": false,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aXjDI",
+			"typeName": "shape"
+		},
+		{
+			"x": 460.02114705739564,
+			"y": 2217.02256122361,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:uosOshFZGyv65BUOkEaK2",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 800.4023942670173,
+				"font": "draw",
+				"textAlign": "middle",
+				"autoSize": false,
+				"scale": 0.9405941131538853,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Algorithims identify patterns and relationships in data and make predictions on unseen data."
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aKUPa",
+			"typeName": "shape"
+		},
+		{
+			"x": 1770.7520815990542,
+			"y": 1912.111631059364,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Qp99SiTnfxqQEEDMs0Hqh",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 164.17366150171028,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"attrs": {
+						"dir": "auto"
+					},
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "Model"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aTS3X",
+			"typeName": "shape"
+		}
+	]
+}

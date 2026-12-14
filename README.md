@@ -82,7 +82,9 @@ Trained for **30 epochs** on OPIXray (YOLOv8s, 640 px, batch 16, about **5.2 h**
 | File | Role |
 |---|---|
 | `convert_opixray.py` | Reads OPIXray annotations (Pascal-VOC XML **or** TXT, matched by filename) and writes normalised YOLO labels. Images with no valid boxes are skipped. |
-| `train.py` | Fine-tunes `yolov8s.pt` for 30 epochs at 640 px and copies the best weights to `models/best.pt`. |
+| `build_dataset.py` | Merges OPIXray with PIDray guns (and optionally CLCXray) into a 6-class dataset for Colab. |
+| `train.py` | Fine-tunes `models/best.pt` at 640 px and saves the best weights to `models/best_guns.pt`. Resumes if interrupted. |
+| `train_colab.ipynb` | Runs the training and the old-vs-new comparison on a Colab GPU. |
 | `app.py` | The Streamlit triage app. The model is cached with `@st.cache_resource`, so it loads once per session. |
 | `models/best.pt` | The trained detector, ready to use (Git LFS, about 22 MB). |
 
@@ -120,41 +122,31 @@ Open `http://localhost:8501`, upload a `.jpg` / `.png` X-ray scan and you get a 
 
 ---
 
-## 🔁 Retrain from scratch
+## 🔁 Fine-tune with guns (Colab)
 
-**1. Download the dataset [**here**](https://github.com/OPIXray-author/OPIXray)**
+This adds a sixth class, `Gun`, to the existing knife detector.
 
+**1. Get the data** and extract it into:
 
+| Folder | Dataset |
+|---|---|
+| `data/raw/opixray/{train,test}` | [OPIXray](https://github.com/OPIXray-author/OPIXray) |
+| `data/raw/pidray/{images,annotations}` | [PIDray, 2021 release](https://github.com/bywang2018/security-dataset) ([Kaggle mirror](https://www.kaggle.com/datasets/banan41k/xray-contraband-detection)) |
+| `data/raw/clcxray/CLCXray` (optional) | [CLCXray](https://github.com/GreysonPhoenix/CLCXray) ([Kaggle mirror in YOLO format](https://www.kaggle.com/datasets/alirzaei/clcxray-yolo)) |
 
-**2. (Optional) Convert the raw OPIXray annotations.** Skip this if `data/yolo/` already exists.
-
-```bash
-python convert_opixray.py
-```
-
-This expects `data/OPIXray/{train,test}` and writes `data/yolo/`.
-
-**3. Check the dataset config.** `train.py` reads `data/xray.yaml`. If your copy doesn't have one, create it:
-
-```yaml
-path: data/yolo
-train: images/train
-val: images/val
-names:
-  0: Folding_Knife
-  1: Straight_Knife
-  2: Scissor
-  3: Utility_Knife
-  4: Multi-tool_Knife
-```
-
-**4. Train**
+**2. Build the merged dataset.** This writes `data/xray_guns.zip`.
 
 ```bash
-python train.py
+python build_dataset.py
 ```
 
-> ⚠️ Ultralytics auto-numbers runs (`customs_xray_v1`, `-2`, `-3`, …). `train.py` copies weights from the un-numbered `customs_xray_v1` folder, so on a re-run you may need to copy `runs/detect/<latest run>/weights/best.pt` to `models/best.pt` yourself.
+**3. Train.** Upload the zip to Google Drive, open `train_colab.ipynb` in [Colab](https://colab.research.google.com) and follow the steps in it. To train on your own GPU instead, run `python train.py`.
+
+The new weights are saved separately as `best_guns.pt`. Compare them with the old model before replacing `models/best.pt`.
+
+> PIDray scans containing a knife are left out, because PIDray does not say which type of knife it is.
+
+> ⚠️ All three datasets are for academic use only. `data/` is git-ignored; please do not republish it.
 
 ---
 

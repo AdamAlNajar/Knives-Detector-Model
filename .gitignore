@@ -1,2 +1,6 @@
 # Rebuilt from data.zip.part-* (see README)
 data.zip
+
+# Datasets and training output (large, and academic-use only: do not publish)
+data/
+runs/
