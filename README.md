@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛃 A Model trained to detect Knives, For use by customs officers
+# 🛃 A Model trained to detect Knives and guns, For use by customs officers
 
 ### AI-powered X-ray baggage triage for customs & airport security
 
